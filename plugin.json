@@ -6,10 +6,10 @@
   "description": "Use approved local language servers and optional debuggers for six language families.",
   "publisher": {
     "name": "Denote",
-    "url": "https://github.com/mbianchidev/denote"
+    "url": "https://github.com/denote-io/denote"
   },
   "license": "MIT",
-  "repository": "https://github.com/mbianchidev/denote",
+  "repository": "https://github.com/denote-io/denote-code-intelligence",
   "icon": "icon.svg",
   "category": "code",
   "compatibility": {
