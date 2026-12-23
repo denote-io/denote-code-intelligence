@@ -55,9 +55,9 @@ URL, size, and SHA-256 digest.
 [v0.1.3](https://github.com/denote-io/denote-code-intelligence/releases/tag/v0.1.3) republishes the identical archive Denote
 already offers (`fcdd431812d58b14cacc905380a5641f606c8fb8ac2a32a84071517890968915`, 27621 bytes),
 built from source commit `75937a627d157f7698703485a5cb686cab9bb576` in
-denote-io/denote. The source in this repository is unchanged from that commit.
+denote-io/denote. The source of that version is unchanged from that commit.
 
-CI rebuilds that version and checks it matches the published archive byte for
+CI rebuilds the current version and checks it matches the published archive byte for
 byte, so a source change cannot ship without a version bump.
 
 ## License
